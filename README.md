@@ -39,7 +39,7 @@ My Ph.D. at the University of Maryland was on **computational geometry in the Fu
 
 ## Tools I use
 
-**Languages:** C++ · C · Python · Lua · JavaScript · Java · C# · SQL · GDScript
+**Languages:** C++ · C · Python · Lua · JavaScript · Java · C# · SQL · GDScript · Rust
 **Also:** CUDA · PyTorch · NumPy · Godot · Unity · d3 · Mathematica · LaTeX · Git · Linux
 
 ## Languages
