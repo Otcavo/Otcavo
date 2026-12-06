@@ -21,6 +21,7 @@ Computer scientist, mathematician and teacher. I work on **computational geometr
 | [Ipe](https://github.com/otfried/ipe) | Extensible drawing editor for geometry figures and papers; core contributor | C++, Lua |
 | **War of the Wormholes: Janitor Duty** | A game on Steam (Windows & macOS). I wrote all the game logic, save/load and Steam integration; artwork with John Thomas Eubank III | Godot / GDScript |
 | **Radiant Foam** | GPU code for a 3D rendering method, integrated with PyTorch | CUDA, C++, Python |
+| [rgeometry](https://github.com/rgeometry/rgeometry) | Rust computational geometry library | Rust |
 | Student tools | 6 open-source tools shipped by research teams I led: Ipe plugins and JavaScript web apps with Python back ends | Lua, JavaScript, Python |
 
 ## Research
