@@ -1,52 +1,40 @@
-# Hello!
+# Hi, I'm Auguste
 
-Computer scientist, mathematician and teacher. I work on **computational geometry**, currently as a postdoctoral researcher at **LORIA / Inria Nancy-Grand Est** (Université de Lorraine), France. 
+I'm a computational geometer and postdoc at **LORIA / Inria Nancy-Grand Est**, France. I turn geometry algorithms into open-source software.
 
-[Website](https://augustegezalyan.netlify.app) · [LinkedIn](https://linkedin.com/in/augustelovesmath) · [oxnar.ag@gmail.com](mailto:oxnar.ag@gmail.com)
+[Website](https://augustegezalyan.netlify.app) · [LinkedIn](https://linkedin.com/in/augustelovesmath) · [Email](mailto:oxnar.ag@gmail.com)
 
----
+## Open-source contributions
 
-## What I'm working on
+**[rgeometry](https://github.com/rgeometry/rgeometry)** · Rust geometry library · [14 merged PRs](https://github.com/rgeometry/rgeometry/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
+- Delaunay triangulation on a half-edge structure ([#260](https://github.com/rgeometry/rgeometry/pull/260), [#261](https://github.com/rgeometry/rgeometry/pull/261))
+- Minimum enclosing ball, closest pair, rotating calipers, convex polygon clipping and monotone chain hull
+- Point location in polygons with holes ([#255](https://github.com/rgeometry/rgeometry/pull/255))
 
-- **CGAL:** building C++ software for the [CGAL](https://www.cgal.org) open-source geometry library at Inria, around geometry on hyperbolic surfaces
-- **Ipe:** second-most active contributor to the [Ipe extensible drawing editor](https://github.com/otfried/ipe) and lead developer of ~40 *ipelets* in its library
-- **Meridian 59:** contributing computer graphics and game design to the open-source online role-playing game
-- **AI-assisted software development:** designing a course that combines traditional coding with AI tools, built around testing, verification and prompt engineering
+**[apfp](https://github.com/rgeometry/apfp)** · Exact geometric predicates in Rust · [2 merged PRs](https://github.com/rgeometry/apfp/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
+- Moved the slow exact stages out of the fast path ([#28](https://github.com/rgeometry/apfp/pull/28))
+- Added an exact `i128` shortcut for incircle tests ([#29](https://github.com/rgeometry/apfp/pull/29))
 
-## Selected projects
+**[Ipe](https://github.com/otfried/ipe)** · Drawing editor for geometry figures · [7 merged PRs](https://github.com/otfried/ipe/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
+- Hexagonal and polar grids, Steiner ellipses and polyline splitting
+- Symbol previews, picking properties from groups, and a macOS LaTeX path fix
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Ipelets-Full-Library](https://github.com/Otcavo/Ipelets-Full-Library) | All my ipelet contributions for SoCG Media 2024, 2025 and 2026, released through three peer-reviewed software papers | Lua |
-| [Ipe](https://github.com/otfried/ipe) | Extensible drawing editor for geometry figures and papers; core contributor | C++, Lua |
-| **War of the Wormholes: Janitor Duty** | A game on Steam (Windows & macOS). I wrote all the game logic, save/load and Steam integration; artwork with John Thomas Eubank III | Godot / GDScript |
-| **Radiant Foam** | GPU code for a 3D rendering method, integrated with PyTorch | CUDA, C++, Python |
-| [rgeometry](https://github.com/rgeometry/rgeometry) | Rust computational geometry library | Rust |
-| Student tools | 6 open-source tools shipped by research teams I led: Ipe plugins and JavaScript web apps with Python back ends | Lua, JavaScript, Python |
+**[Meridian 59](https://github.com/Meridian59/Meridian59)** · Open-source online RPG · [3 merged PRs](https://github.com/Meridian59/Meridian59/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
+- Fixed gauntlets vanishing under robes, a graphics gap dating back to ~1996 ([#1553](https://github.com/Meridian59/Meridian59/pull/1553))
+  - Extracted the art from the game's own binary sprite format, worked out from its source code
+  - Algorithmically fitted gauntlets over the robes' hands across ~300 frames in four sprite sets, then retouched them by hand
+- Book and coin sound effects ([#1657](https://github.com/Meridian59/Meridian59/pull/1657), [#1658](https://github.com/Meridian59/Meridian59/pull/1658))
 
-## Research
+## Also building
 
-My Ph.D. at the University of Maryland was on **computational geometry in the Funk and Hilbert metrics**. Highlights:
+- **Hyperbolic surfaces** *(private repo for now)*: C++ software for [CGAL](https://www.cgal.org), built at Inria
+- **[Ipelets-Full-Library](https://github.com/Otcavo/Ipelets-Full-Library):** ipelets from three SoCG Media papers (2024–2026)
+- **War of the Wormholes: Janitor Duty:** a game on Steam, for which I wrote all the game logic
 
-- 11 peer-reviewed papers at SoCG, SWAT, WADS and CCCG, and 7 talks at international conferences in 5 countries
+## Research and teaching
+
+- Ph.D. from the University of Maryland on the Funk and Hilbert metrics, with 11 peer-reviewed papers
 - Solved the previously open distance and diameter problems on hyperbolic surfaces (arXiv, 2026)
-- Figures for *Computational Intractability* (MIT Press, 2026) and mathematical art shown at the Bridges 2026 exhibition
+- Led 7 student research teams (44 students), and all 7 projects were published
 
-## Teaching & mentoring
-
-- Sole instructor of **Honors Introduction to Algorithms** at the University of Maryland; six years as a teaching assistant in algorithms, discrete structures and vector calculus
-- Led **7 student research teams (44 students)**, including undergraduates, Master's and high-school students, and all 7 projects were published
-- Passionate about **neurodiversity in education** and making CS and maths accessible to every student
-
-## Tools I use
-
-**Languages:** C++ · C · Python · Lua · JavaScript · Java · C# · SQL · GDScript · Rust
-**Also:** CUDA · PyTorch · NumPy · Godot · Unity · d3 · Mathematica · LaTeX · Git · Linux
-
-## Languages
-
-English (native) · Français (C1, my daily working language) · Deutsch (learning!)
-
----
-
-<sub>Always happy to chat about geometry, teaching, open source or games. Feel free to reach out.</sub>
+**Mostly using:** C++ · Rust · Lua · Python
