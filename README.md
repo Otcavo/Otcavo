@@ -1,4 +1,4 @@
-# Hi, I'm Auguste
+# Hi,
 
 I'm a computational geometer.
 
@@ -7,13 +7,13 @@ I'm a computational geometer.
 ## Open-source contributions
 
 **[rgeometry](https://github.com/rgeometry/rgeometry)** · Rust geometry library · [14 merged PRs](https://github.com/rgeometry/rgeometry/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
-- Delaunay triangulation on a half-edge structure ([#260](https://github.com/rgeometry/rgeometry/pull/260), [#261](https://github.com/rgeometry/rgeometry/pull/261))
-- Minimum enclosing ball, closest pair, rotating calipers, convex polygon clipping and monotone chain hull
+- Delaunay triangulation on a DCEL structure ([#260](https://github.com/rgeometry/rgeometry/pull/260), [#261](https://github.com/rgeometry/rgeometry/pull/261))
+- Minimum enclosing ball, closest pair, rotating calipers, convex polygon clipping, benchmarking, and monotone chain hull
 - Point location in polygons with holes ([#255](https://github.com/rgeometry/rgeometry/pull/255))
 
 **[apfp](https://github.com/rgeometry/apfp)** · Exact geometric predicates in Rust · [2 merged PRs](https://github.com/rgeometry/apfp/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
 - Moved the slow exact stages out of the fast path ([#28](https://github.com/rgeometry/apfp/pull/28))
-- Added an exact `i128` shortcut for incircle tests ([#29](https://github.com/rgeometry/apfp/pull/29))
+- Added an exact `i128` shortcut for exact incircle tests ([#29](https://github.com/rgeometry/apfp/pull/29))
 
 **[Ipe](https://github.com/otfried/ipe)** · Drawing editor for geometry figures · [7 merged PRs](https://github.com/otfried/ipe/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
 - Hexagonal and polar grids, Steiner ellipses and polyline splitting
@@ -21,9 +21,9 @@ I'm a computational geometer.
 
 **[Meridian 59](https://github.com/Meridian59/Meridian59)** · Open-source online RPG · [3 merged PRs](https://github.com/Meridian59/Meridian59/pulls?q=is%3Apr+author%3AOtcavo+is%3Amerged)
 - Fixed gauntlets vanishing under robes, a graphics gap dating back to ~1996 ([#1553](https://github.com/Meridian59/Meridian59/pull/1553))
-  - Extracted the art from the game's own binary sprite format, worked out from its source code
+  - Extracted the art from the game's binary sprite format, worked out from its source code
   - Algorithmically fitted gauntlets over the robes' hands across ~300 frames in four sprite sets, then retouched them by hand
-- Book and coin sound effects ([#1657](https://github.com/Meridian59/Meridian59/pull/1657), [#1658](https://github.com/Meridian59/Meridian59/pull/1658))
+- Book and coin sound effects integrated ([#1657](https://github.com/Meridian59/Meridian59/pull/1657), [#1658](https://github.com/Meridian59/Meridian59/pull/1658))
 
 ## Also building
 
