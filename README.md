@@ -1,6 +1,6 @@
 # Hi, I'm Auguste
 
-I'm a computational geometer and postdoc at **LORIA / Inria Nancy-Grand Est**, France. I turn geometry algorithms into open-source software.
+I'm a computational geometer.
 
 [Website](https://augustegezalyan.netlify.app) · [LinkedIn](https://linkedin.com/in/augustelovesmath) · [Email](mailto:oxnar.ag@gmail.com)
 
